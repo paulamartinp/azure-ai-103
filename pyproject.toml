@@ -10,4 +10,7 @@ dependencies = [
     "azure-identity>=1.26.0",
     "openai<3",
     "python-dotenv>=1.2.4",
+    "uvicorn",
+    "mcp",
+    "fastmcp"
 ]
