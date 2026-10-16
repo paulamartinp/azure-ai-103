@@ -12,5 +12,8 @@ dependencies = [
     "python-dotenv>=1.2.4",
     "uvicorn",
     "mcp",
-    "fastmcp"
+    "fastmcp",
+    "pydantic>=2,<3",
+    "agent-framework-core",
+    "agent-framework-foundry"
 ]
