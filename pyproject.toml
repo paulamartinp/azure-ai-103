@@ -19,6 +19,7 @@ dependencies = [
     "httpx>=0.28.1",
     "mcp>=2.3.0",
     "openai<3",
+    "playsound3>=3.3.2",
     "python-dotenv>=1.2.4",
     "sse-starlette>=3.5.0",
     "starlette>=1.8.0",
